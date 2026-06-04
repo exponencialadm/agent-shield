@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.tgz
+.npmrc
+.NPM
+.env
+.env.*
+!.env.example
+*.log

@@ -1,0 +1,65 @@
+{
+  "name": "@exponencial/agent-shield",
+  "version": "0.1.0",
+  "description": "Prompt injection protection API, SDK and agent skill for AI products, chats and automation.",
+  "type": "module",
+  "bin": {
+    "agent-shield": "bin/agent-shield.mjs",
+    "exponencial-agent-shield": "bin/agent-shield.mjs"
+  },
+  "exports": {
+    ".": "./lib/index.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "skills/",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --check lib/index.mjs && node --check bin/agent-shield.mjs && node bin/agent-shield.mjs --help"
+  },
+  "keywords": [
+    "prompt-injection",
+    "prompt-injection-protection",
+    "agent-security",
+    "ai-agent-security",
+    "ai-security",
+    "jailbreak-detection",
+    "llm-security",
+    "ai-governance",
+    "agent-governance",
+    "ai-safety",
+    "chatbot-security",
+    "guardrails",
+    "iso-27001",
+    "iso-42001",
+    "compliance",
+    "sec-ai",
+    "exponencial",
+    "codex",
+    "claude",
+    "cursor",
+    "openclaw",
+    "skills",
+    "sdk"
+  ],
+  "homepage": "https://exponencialadm.net/pt-br/protecao-prompt-injection-agentes-ia/",
+  "bugs": {
+    "url": "https://github.com/exponencialadm/agent-shield/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/exponencialadm/agent-shield.git"
+  },
+  "author": "Exponencial Administração & Tecnologia <contato@exponencialadm.net> (https://exponencialadm.net)",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}

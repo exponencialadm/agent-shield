@@ -1,0 +1,8 @@
+interface:
+  display_name: "Agent Shield"
+  short_description: "Protect agents from prompt injection"
+  brand_color: "#9A7312"
+  default_prompt: "Use $agent-shield to add prompt injection protection, feedback, quota handling and usage stats to this AI agent."
+
+policy:
+  allow_implicit_invocation: true
