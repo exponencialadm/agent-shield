@@ -1,6 +1,6 @@
 {
   "name": "@exponencial/agent-shield",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Prompt injection protection API, SDK and agent skill for AI products, chats and automation.",
   "type": "module",
   "bin": {
